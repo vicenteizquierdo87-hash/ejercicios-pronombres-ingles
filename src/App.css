@@ -1,0 +1,234 @@
+.app {
+  min-height: 100vh;
+  padding: 20px;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.header {
+  text-align: center;
+  color: white;
+  margin-bottom: 40px;
+  padding: 30px 20px;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+.main-menu {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.ejercicio-card {
+  background: white;
+  border-radius: 15px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.ejercicio-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.ejercicio-card h2 {
+  color: #667eea;
+  margin-bottom: 15px;
+  font-size: 1.8rem;
+}
+
+.ejercicio-card p {
+  color: #666;
+  margin-bottom: 25px;
+  font-size: 1.1rem;
+}
+
+.btn-empezar {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-empezar:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.btn-volver {
+  background: #6c757d;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.btn-volver:hover {
+  background: #5a6268;
+  transform: translateX(-3px);
+}
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .app {
+    padding: 15px;
+  }
+
+  .header {
+    padding: 25px 15px;
+    margin-bottom: 30px;
+  }
+
+  .header h1 {
+    font-size: 2rem;
+  }
+
+  .main-menu {
+    max-width: 100%;
+  }
+
+  .ejercicio-card {
+    padding: 35px 30px;
+  }
+}
+
+/* Móviles grandes y tablets pequeñas */
+@media (max-width: 768px) {
+  .app {
+    padding: 10px;
+  }
+
+  .header {
+    padding: 20px 10px;
+    margin-bottom: 25px;
+  }
+
+  .header h1 {
+    font-size: 1.6rem;
+    margin-bottom: 8px;
+  }
+
+  .header p {
+    font-size: 0.95rem;
+  }
+
+  .main-menu {
+    max-width: 100%;
+  }
+
+  .ejercicio-card {
+    padding: 25px 20px;
+  }
+
+  .ejercicio-card h2 {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+  }
+
+  .ejercicio-card p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+  }
+
+  .btn-empezar {
+    padding: 12px 30px;
+    font-size: 1rem;
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .btn-volver {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+    width: auto;
+    margin-bottom: 15px;
+  }
+}
+
+/* Móviles pequeños */
+@media (max-width: 480px) {
+  .app {
+    padding: 8px;
+  }
+
+  .header {
+    padding: 15px 8px;
+    margin-bottom: 20px;
+  }
+
+  .header h1 {
+    font-size: 1.4rem;
+    line-height: 1.3;
+  }
+
+  .header p {
+    font-size: 0.85rem;
+  }
+
+  .ejercicio-card {
+    padding: 20px 15px;
+    border-radius: 12px;
+  }
+
+  .ejercicio-card h2 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+  }
+
+  .ejercicio-card p {
+    font-size: 0.9rem;
+    margin-bottom: 18px;
+  }
+
+  .btn-empezar {
+    padding: 12px 25px;
+    font-size: 0.95rem;
+    width: 100%;
+  }
+
+  .btn-volver {
+    padding: 8px 16px;
+    font-size: 0.85rem;
+  }
+}
+
+/* Pantallas muy pequeñas */
+@media (max-width: 360px) {
+  .header h1 {
+    font-size: 1.2rem;
+  }
+
+  .header p {
+    font-size: 0.8rem;
+  }
+
+  .ejercicio-card {
+    padding: 18px 12px;
+  }
+
+  .ejercicio-card h2 {
+    font-size: 1.2rem;
+  }
+}

@@ -1,0 +1,42 @@
+================================================================================
+MEJORAS PROPUESTAS - Ejercicios de Pronombres en Inglés
+================================================================================
+
+🎨 UI/UX
+--------
+1. Animaciones - Agregar transiciones suaves al cambiar ejercicios y mostrar resultados
+2. Diseño responsivo mejorado - Optimizar para móviles y tablets
+3. Tema oscuro - Opción de modo claro/oscuro
+4. Retroalimentación visual - Más efectos visuales al acertar/fallar
+
+📚 FUNCIONALIDAD
+----------------
+5. Más tipos de ejercicios - Pronombres objeto (me, you, him, her, etc.)
+6. Niveles de dificultad - Básico, intermedio, avanzado
+7. Persistencia de datos - Guardar puntuaciones en localStorage
+8. Historial de desempeño - Ver progreso del estudiante
+9. Temporizador - Ejercicios contra reloj
+10. Retroalimentación sonora - Sonidos al acertar/fallar
+
+🏗️ CÓDIGO
+---------
+11. Modularizar componentes - Separar botones, tarjetas, barras de progreso en componentes
+12. Extraer datos - Mover ejercicios a un archivo JSON separado
+13. Validación de imágenes - Mejor manejo cuando las imágenes no cargan
+14. Configuración centralizada - Constantes de la app en un archivo
+
+📊 CARACTERÍSTICAS EDUCATIVAS
+-----------------------------
+15. Pronunciación - Botón para escuchar cómo se pronuncia cada pronombre
+16. Explicaciones más detalladas - Mostrar contexto de uso del pronombre
+17. Ejercicios aleatorios - Mezclar el orden de los ejercicios
+18. Categorías de ejercicios - Agrupar por tipo de pronombre
+
+🔧 TÉCNICAS
+-----------
+19. TypeScript - Agregar tipos para mayor seguridad
+20. Testing - Tests unitarios para componentes críticos
+
+================================================================================
+Fecha: 15 de enero de 2026
+================================================================================
